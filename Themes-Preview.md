@@ -1,5 +1,6 @@
 
 
+
 A preview of all of the color schemes. Keep in mind that the actual board color is independent of the theme and can be configured in the regular Lichess settings. Full albums of each theme showcasing other screens available [here](https://github.com/algertc/prettierdiscord-themes/tree/main/media)
 
 
@@ -41,3 +42,6 @@ A preview of all of the color schemes. Keep in mind that the actual board color 
 
 ## Sleek Golden Watermelon
 ![enter image description here](https://github.com/algertc/prettierdiscord-themes/blob/main/media/Dark_Background/Sleek%20Golden%20Watermelon/Homescreen.png?raw=true)
+
+## Chess.com
+![enter image description here](https://github.com/algertc/prettierlichess-themes/blob/main/media/Dark_Background/ChessDotCom/Homescreen.png?raw=true)
